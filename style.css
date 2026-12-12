@@ -1,0 +1,16 @@
+body {
+    --dark: #555;
+    --light: #eee;
+    --lighter: #f3f3f3;
+    --lightest: #fff;
+
+    background-color: var(--light);
+    color: var(--dark);
+}
+
+box {
+    padding: 1rem;
+    border: 0.125rem solid var(--dark);
+    border-radius: 0.5rem;
+    box-shadow: -1rem 1rem var(--dark);
+}
